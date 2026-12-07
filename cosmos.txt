@@ -7,4 +7,8 @@ vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?security=realit
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@83.171.241.206:443?security=reality&encryption=none&pbk=C7PupVjB7qRNSoIsmmb4W0WC68_bATFNynrPBbWtBks&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=691fd6t.de15.hopnode.icu&sid=03aa1508a969c267#0664%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%20TG%3A%20%40YoutubeUnBlockRu
 
 
+vless://45e66283-51ea-4184-8104-bef27b73b989@92.243.66.216:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu#0525 | 🇷🇺 Russia | VLESS | TG: @YoutubeUnBlockRu
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?type=xhttp&security=tls&fp=firefox&sni=96c7d0b7.ferrin.uk&path=/fr&mode=stream-one&extra={"xmux":{"hMaxReusableSecs":"1140-1260","maxConnections":3}}#0715 | 🌐 Unknown | VLESS | TG: @YoutubeUnBlockRu
+vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa&sni=6eceedt.tr2.safetunn.shop#0458 | 🇹🇷 Turkey | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
+
 
