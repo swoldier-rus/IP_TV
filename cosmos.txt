@@ -1,2 +1,5 @@
+vless://541b03bd-360c-4b0b-84be-0f49aa25ed4c@pl.voskvpn.ru:20115?type=grpc&security=tls&fp=firefox&sni=multilocation.voskvpn.ru&serviceName=vosk-grpc#1766 | 🌐 Unknown | VLESS | TG: @YoutubeUnBlockRu
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.6.122:443?type=xhttp&security=tls&fp=firefox&sni=96c7d0b7.ferrin.uk&path=/lv&mode=auto#0588 | 🇷🇺 Russia | VLESS | TG: @YoutubeUnBlockRu
 vless://c84c315a-30a1-4080-9db7-9a2bcdaf72b2@78.159.246.34:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE&sni=wl3.milas.top#0249 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu
+vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?type=grpc&security=tls&fp=firefox&sni=multilocation.voskvpn.ru&serviceName=vosk-grpc#1397 | 🇷🇺 Russia | VLESS | TG: @YoutubeUnBlockRu
 vless://c84c315a-30a1-4080-9db7-9a2bcdaf72b2@ug6luxsp.edgecdn.pro:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=HNWITFJIXnw95R_sAmdPPV80FJ-flx0CN9Nk7EO9WWE&sni=wl3.milas.top#0065 | 🌐 Unknown | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu
