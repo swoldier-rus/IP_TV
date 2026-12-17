@@ -1,15 +1,15 @@
-vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@nl-pool-rw-04.hpdata.click:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8O5GUxAy3ZldRJKKW6WirDwVYZNGY7ZS4b1sMeE8OSw&sid=7df9182c9163d8f3&sni=wargaming.net#0042 | 🌐 Unknown | VLESS | TG: @YoutubeUnBlockRu
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.216:19999?#0353 | 🇨🇦 Canada | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.54:19999?#0451 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu
-vless://224c8060-a8ad-47f2-8769-ac77cb2e47cc@189.74.106.201:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.kieselgarten.top#1222 | 🇷🇺 Russia | VLESS | TG: @YoutubeUnBlockRu
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.54:19999?#0479 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.63:19999?#0704 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?type=grpc&security=tls&fp=chrome&sni=sync.2ml.bid&mode=gun&serviceName=v3-direct#0710 | ☁️ Cloudflare | VLESS | TG: @YoutubeUnBlockRu
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.162:19999?#1117 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu
-vless://d31ca1d8-822b-422d-8d0b-c67f240600d8@179.253.95.186:2053?type=xhttp&security=tls&fp=chrome&sni=streamlive-get.portal-guard.com&path=/assets/stream-7e92c4/&host=streamlive-get.portal-guard.com&mode=auto#0026 | 🇵🇱 Poland | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@164.37.216.9:19999?#0057 | 🇰🇭 Cambodia | SS | 📺 YT | TG: @YoutubeUnBlockRu
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.215.18:19999?#0466 | 🇸🇬 Singapore | SS | 📺 YT | TG: @YoutubeUnBlockRu
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.141.18:19999?#0018 | 🇮🇳 India | SS | 📺 YT | TG: @YoutubeUnBlockRu
 vless://5736571c-e517-4066-a8a6-fc3cd2adc0d0@193.42.39.238:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=sRZGu1BrTQKg8pfCu9lcDr1R8PdWTs3bT5fxPUtxaxU&sni=selos1.white-aist.com#0936 | 🇸🇪 Sweden | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
+vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?type=grpc&security=tls&fp=chrome&sni=sync.2ml.bid&mode=gun&serviceName=v3-direct#0710 | ☁️ Cloudflare | VLESS | TG: @YoutubeUnBlockRu
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.54:19999?#0479 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.54:19999?#0451 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.162:19999?#1117 | 🇺🇸 USA | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu
+vless://224c8060-a8ad-47f2-8769-ac77cb2e47cc@189.74.106.201:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.kieselgarten.top#1222 | 🇷🇺 Russia | VLESS | TG: @YoutubeUnBlockRu
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.141.18:19999?#0018 | 🇮🇳 India | SS | 📺 YT | TG: @YoutubeUnBlockRu
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.215.18:19999?#0466 | 🇸🇬 Singapore | SS | 📺 YT | TG: @YoutubeUnBlockRu
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@164.37.216.9:19999?#0057 | 🇰🇭 Cambodia | SS | 📺 YT | TG: @YoutubeUnBlockRu
+vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@82.41.162.43:25284?type=xhttp&security=tls&fp=firefox&sni=al4.h1cloud.asia&mode=auto#0260 | 🇸🇪 Sweden | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
+vless://003be168-dcbe-4039-84c3-4af09cf9935e@107.148.153.199:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4&sid=c0056ef5&sni=v1-dy.ixigua.com#0318 | 🇺🇸 USA | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
+vless://d31ca1d8-822b-422d-8d0b-c67f240600d8@179.253.95.186:2053?type=xhttp&security=tls&fp=chrome&sni=streamlive-get.portal-guard.com&path=/assets/stream-7e92c4/&host=streamlive-get.portal-guard.com&mode=auto#0026 | 🇵🇱 Poland | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.200.18:19999?#0278 | Taiwan | SS | 📺 YT | TG: @YoutubeUnBlockRu
-vless://55bd4521-3f45-4749-9855-6f37d0140984@188.132.174.143:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&sid=4fe1be6dc5eb3a59&sni=c739cet.pl6.hopnode.icu#0017 | 🇹🇷 Turkey | VLESS | 📺 YT | TG: @YoutubeUnBlockRu
+vless://e4cadc49-d18e-4fb7-847f-700d79faf27e@ec51edt.de12.velloran.shop:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_T0JshWKPS3ZunlofKC64Vi_QkdN5tvq00q_rFhxAXM&sid=ffc29a8801083c28&sni=ec51edt.de12.velloran.shop#0255 | 🌐 Unknown | VLESS | TG: @YoutubeUnBlockRu
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.216:19999?#0353 | 🇨🇦 Canada | SS | 🌟 Gemini | 📺 YT | TG: @YoutubeUnBlockRu
